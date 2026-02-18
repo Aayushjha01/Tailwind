@@ -1,5 +1,6 @@
 import React from 'react'
 import Button from './Button'
+import  img1  from'../assets/fb.jpg'
 const Footer = () => {
   return (
    <div className="bg-red-300  py-3">
@@ -31,10 +32,10 @@ const Footer = () => {
       <div className='bg-[white] h-[1px] w-full '></div>
       <div className="max-w-[60rem] m-auto flex justify-between pt-3">
         <div className='flex gap-5'>
-          <a href="">Logo1</a>
-          <a href="">Logo2</a>
+          <a href=""><img src={img1} alt="" className='w-6 h-6'/></a>
+          <a href=""><img src={img1} alt=""  className='w-6 h-6'/></a>
         </div>
-        <p>Lorem ipsum cjajasdjvdaklhakljakl </p>
+        <p>All Rights reserved to company</p>
     </div>
     </div>
   )
